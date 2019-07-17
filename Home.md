@@ -8,4 +8,4 @@ Database: MongoDB
 Public API used: [Musixmatch](https://www.musixmatch.com/)
 
 ## Milestones
-[Prototype APIs](https://github.com/Chloejia123/cs5610-final-project-music-together/wiki/PROTOTYPE)
+[Prototype](https://github.com/Chloejia123/cs5610-final-project-music-together/wiki/PROTOTYPE)
