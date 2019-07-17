@@ -1,0 +1,15 @@
+Welcome to the cs5610-final-project-music-together wiki!
+
+POST  
+api/users  
+Register a new user
+
+GET  
+api/auth  
+Test authentication user and token by user id
+
+POST  
+api/auth  
+Authenticate user and get token
+
+
