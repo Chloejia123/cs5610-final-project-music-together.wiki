@@ -20,3 +20,16 @@ POST Private
 api/profile
 Create or update a user profile 
 
+GET Public
+api/profile
+Get all profiles
+
+GET Public
+api/profile/user/:user_id
+Get profile by user ID
+
+DELETE Private
+api/profile
+Delete profile and its associated user and posts
+
+
