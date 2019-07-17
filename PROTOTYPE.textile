@@ -1,15 +1,22 @@
 Welcome to the cs5610-final-project-music-together wiki!
 
-POST  
+POST  Public
 api/users  
 Register a new user
 
-GET  
+GET  Public
 api/auth  
 Test authentication user and token by user id
 
-POST  
+POST  Public
 api/auth  
 Authenticate user and get token
 
+GET Private
+api/profile/me
+Get current logged-in user's profile
+
+POST Private
+api/profile
+Create or update a user profile 
 
