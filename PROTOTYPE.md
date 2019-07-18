@@ -33,5 +33,5 @@ The APIs under `api/search/` called the Spotify public APIs
 
 ### **Search 'summer' under playlists (click Playlist button first, then type summer into search bar then click search):**
 ![](https://github.com/Chloejia123/cs5610-final-project-music-together/blob/search/wiki/Screen%20Shot%202019-07-18%20at%205.29.00%20PM.png)
-**Show details: **
+**Show details:**
 ![](https://github.com/Chloejia123/cs5610-final-project-music-together/blob/search/wiki/Screen%20Shot%202019-07-18%20at%205.29.25%20PM.png)
