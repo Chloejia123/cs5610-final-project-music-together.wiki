@@ -18,13 +18,14 @@ Notes:
 The APIs under `api/search/` called the Spotify public APIs
 
 Example search criteria, summary results, and details results.
+
 Search 'summer' under all (the default):
 ![](https://github.com/Chloejia123/cs5610-final-project-music-together/blob/search/wiki/Screen%20Shot%202019-07-18%20at%205.28.25%20PM.png)
 Show details:
 ![](https://github.com/Chloejia123/cs5610-final-project-music-together/blob/search/wiki/Screen%20Shot%202019-07-18%20at%205.28.38%20PM.png)
 
 Search 'summer' under artists (click Artist button first, then type summer into search bar then click search):
-https://github.com/Chloejia123/cs5610-final-project-music-together/blob/search/wiki/Screen%20Shot%202019-07-18%20at%205.29.34%20PM.png
+![](https://github.com/Chloejia123/cs5610-final-project-music-together/blob/search/wiki/Screen%20Shot%202019-07-18%20at%205.29.34%20PM.png)
 Show details:
 ![](https://github.com/Chloejia123/cs5610-final-project-music-together/blob/search/wiki/Screen%20Shot%202019-07-18%20at%205.29.58%20PM.png)
 
