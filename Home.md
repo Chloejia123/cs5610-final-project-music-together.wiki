@@ -5,7 +5,7 @@ This is a social web app project for music enthusiasts!
 Front-end: React-Redux  
 Back-end: Nodejs, Express  
 Database: MongoDB  
-Public API used: [Musixmatch](https://www.musixmatch.com/)
+Public APIs used: [Spotify API](https://developer.spotify.com/documentation/web-api/) & [Musixmatch](https://www.musixmatch.com/)
 
 ## Milestones
 [Prototype](https://github.com/Chloejia123/cs5610-final-project-music-together/wiki/PROTOTYPE)
