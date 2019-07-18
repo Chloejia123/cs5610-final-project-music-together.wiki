@@ -1,4 +1,6 @@
 # Welcome to the cs5610-final-project-music-together wiki!
+## Heroku Link: https://music-together-cs5610-team11.herokuapp.com/
+## Available APIs
 
 | Method | Access | Routes | Description |
 | ------ | ------ | ------ | ----------- |
