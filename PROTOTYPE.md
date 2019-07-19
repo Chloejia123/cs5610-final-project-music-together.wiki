@@ -23,6 +23,8 @@ The APIs under `api/search/` called the Spotify public APIs
 
 ## Example search criteria, summary results, and details results.
 
+Go to [Search Page](https://music-together-cs5610-team11.herokuapp.com/search).
+
 ### **Search 'summer' under all (the default):**
 ![](https://github.com/Chloejia123/cs5610-final-project-music-together/blob/master/wiki/Screen%20Shot%202019-07-18%20at%205.28.25%20PM.png)
 **Show details:**
